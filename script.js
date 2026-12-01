@@ -1,17 +1,8 @@
-function showFact() {
-    document.getElementById("fact").textContent =
-        "My favorite Pokemon is Audino.";
+function changeImage() {
+    if (document.getElementById("meow").src == "kitty.jpeg"){
+        document.getElementById("meow").src = "kitty.jpeg";
+    } else {
+        document.getElementById("meow").src = "happykitty.jpeg";
+    }
 }
-
-function backgroundcolourchange() {
-    document.body.style.backgroundColor =
-        "lightblue";
-}
-
-function showname() {
-    let name = document.getElementById("username").value;
-    alert("Hello "+ name +"!");
-}
-
-
 
